@@ -11,3 +11,7 @@ this project showcases my learning journey of coding language - JavaScript & Typ
 
 ## Folder Structure :
 
+#JS_11 : Array with negative index, Object Basics, CRUD, Object Reference Change 
+#JS_12 : Nested Objects, Object Comparison, Object Copy - Shallow copy or Deep copy , Object to JSON and JSON to Object
+#JS_13 : functions
+#JS_14 : 
