@@ -15,6 +15,6 @@ this project showcases my learning journey of coding language - JavaScript & Typ
 
     JS_12 : Nested Objects, Object Comparison, Object Copy - Shallow copy or Deep copy , Object to JSON and JSON to Object
 
-    JS_13 : functions
+    JS_13 : functions 
     
-    JS_14 : 
+    JS_14 : functions continued - return type, named expression functions, function hoisting, duplicate functions, function overloading, function chaining
