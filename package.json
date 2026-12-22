@@ -3,10 +3,11 @@
   "version": "1.0.0",
   "description": "this is my project to learn JavaScript, TypeScript - PlayWright",
   "main": "index.js",
-  "type":"commonjs",
+  "type":"module",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
+  "keywords": [],
   "author": "Anu Jimmy",
   "license": "ISC"
 }
