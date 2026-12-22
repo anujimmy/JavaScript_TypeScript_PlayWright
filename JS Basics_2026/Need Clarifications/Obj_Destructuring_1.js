@@ -59,7 +59,8 @@ function getPropertyPaymentMethods({PropertyDetails:{paymentMethodsAccepted:[m1,
 }
 
 
-function setEmailContent(){
+function setSMSContent(){
+
       getCustomerDetails(bookingDetails);
       getPropertyDetails(bookingDetails);
       getBookingDates(bookingDetails);
@@ -67,4 +68,4 @@ function setEmailContent(){
       getPropertyPaymentMethods(bookingDetails);
 }
 
-setEmailContent();
+setSMSContent();

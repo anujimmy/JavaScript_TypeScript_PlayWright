@@ -85,8 +85,8 @@ let student = {
 
 console.log(student.skills);
 
-let {userid , howOld, skills :[skill1, skill2]} = student;
-console.log(userid, howOld,  skill1, skill2);
+let {userid , howOld, skills :[, skill2]} = student;
+console.log(userid, howOld, skill2);
 
 console.log(student.skills[0]);// not destructuring simple printing.
 
