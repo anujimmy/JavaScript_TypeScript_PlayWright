@@ -145,15 +145,15 @@ console.log(newAuthor);
 
 
 // if there is only 1 parameter we dont need parentheses let finalMarks = (marks) can be written as let finalMarks = marks
-let finalMarks = marks => marks +10;
+let finalMarks = marks => marks + 10;
 let examFinal = finalMarks(25);
 console.log(examFinal);
 
 let user = {
-      name : "Peter",
-      age : 39,
-      salary : 23.66,
-      isActive : true
+      name: "Peter",
+      age: 39,
+      salary: 23.66,
+      isActive: true
 }
 /* let getData = (userObj) => {
       console.log(userObj.name);
@@ -161,19 +161,21 @@ let user = {
 let getData = userObj => console.log(userObj.name);
 getData(user); // calling by using object as reference
 
-let getInfo = ({name,age}) => {// object destructuring
-      console.log(name,age);
+let getInfo = ({ name, age }) =>
+{// object destructuring
+      console.log(name, age);
 }
 
 getInfo(user);
 
-let getInfo1 = ({name, age}, {name : personName}) =>{
+let getInfo1 = ({ name, age }, { name: personName }) =>
+{
       console.log(name, age, personName);
 }
 // destructuring with 2 objects , since name is duplicate we are renaming it as personname
-getInfo1(user,{
-      name : "john",
-      age : 60
+getInfo1(user, {
+      name: "john",
+      age: 60
 })
 
 
