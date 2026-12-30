@@ -30,12 +30,12 @@ function finding(callback1, callback2, num){
       callback2(num);
 };
 
-let async = function(num1){
+let anonymousfn = function(num1){
       console.log("coding JS with ",num1);
 };
 
-let arrow = (num2) =>{
+let arrowfn = (num2) =>{
       console.log("running JS with ",num2);
 };
 
-finding(async,arrow,100);
+finding(anonymousfn,arrowfn,100);

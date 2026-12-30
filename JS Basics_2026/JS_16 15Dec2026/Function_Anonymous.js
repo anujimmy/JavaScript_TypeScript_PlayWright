@@ -1,7 +1,6 @@
 
 //calling a function by its name
-function test ()
-{
+function test (){
       console.log('test.....');
 }
 test();
@@ -12,15 +11,13 @@ test();
 //only expression name..
 
 
-let print = function ()
-{
+let print = function (){
       console.log('Hello world !!!');
 }
 // print is the expression name & we call the function using the expression name
 print();
 
-let add = function (a, b)
-{
+let add = function (a, b){
       return a + b;
 }
 
@@ -28,8 +25,7 @@ console.log(add(100, 200));
 
 //WAF to implement Crossbrowser 
 
-let launchBrowser = function (strBrowserName)
-{
+let launchBrowser = function (strBrowserName){
       switch (strBrowserName.trim().toLowerCase())
       {
             case 'chrome':
