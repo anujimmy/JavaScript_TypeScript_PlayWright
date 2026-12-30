@@ -4,8 +4,11 @@ let multiplication = (a, b) => a * b;
 let division = (a, b) => a / b;
 let modulus = (a, b) => a % b;
 
-function calculator (operation, x, y)
-{
+let average  = (a,b) =>{
+      return (a + b) / 2;
+}
+
+function calculator (operation, x, y){
       console.log("calculating something .....");
       console.log(operation.name + " is calculated with variables", x, " and ", y);
       return operation(x, y);
@@ -39,3 +42,8 @@ let arrowfn = (num2) =>{
 };
 
 finding(anonymousfn,arrowfn,100);
+
+console.log("_____________________");
+
+res = calculator(average,50,50);
+console.log(res);
